@@ -1,97 +1,78 @@
-# Okay Express International — React + Vite + Supabase + Local API Server
+# Okay Express International (OEI) 🚀
 
-This repo includes:
+### A modern, full-stack logistics & courier management platform
 
-- **Frontend**: React + Vite (runs on `http://localhost:5173`)
-- **Local API**: Express server that serves the handlers in `api/*.js` under `/api/*`.
-  (runs on `http://localhost:3001`)
-- **Auth**: Supabase auth + optional Google OAuth
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Backend-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
+## 📋 Overview
+OEI is a full-stack logistics and courier management web application featuring real-time shipment tracking, an AI-powered chat assistant, an analytics dashboard, and Google OAuth authentication — built to demonstrate production-grade frontend/backend architecture.
 
+## ✨ Features
+- 🌍 Global shipment tracking with live status updates
+- 🤖 AI-powered customer support chat widget
+- 📊 Analytics dashboard with real-time data visualization
+- 🔐 Secure authentication (Google OAuth + Supabase Auth)
+- 📱 Fully responsive, modern UI with Tailwind CSS v4
+- ⚡ Fast, type-safe frontend built with React + TypeScript + Vite
+- 🗄️ RESTful API backend with Express + Supabase (PostgreSQL)
 
-## Prerequisites
-- Node.js (LTS) + npm
+## 🛠️ Tech Stack
+**Frontend:** React, TypeScript, Vite, Tailwind CSS v4, Framer Motion  
+**Backend:** Node.js, Express  
+**Database/Auth:** Supabase (PostgreSQL, Auth)  
+**Deployment:** Vercel (frontend), Render (API)
 
-## Local setup
+## 🚀 Getting Started
 
-### 1) Install dependencies
+### Prerequisites
+- Node.js v18+
+- npm
 
+### Installation
 ```bash
+# Clone the repository
+git clone <repo-url>
+cd okay-express-internation
+
+# Install frontend dependencies
 npm install
+
+# Install backend dependencies
+cd server && npm install && cd ..
 ```
 
-### 2) Configure environment variables
-
-Create env files from the examples:
-
+### Environment Setup
+Copy the example env files and add your credentials:
 ```bash
-copy .env.example .env
-copy server/.env.example server/.env
+cp .env.example .env
+cp server/.env.example server/.env
 ```
+Fill in your Supabase URL, Service Role Key, and Google OAuth credentials.
 
-Fill in real values:
-
-- **Root `.env`** (Vite)
-
-  - `VITE_SUPABASE_URL`
-  - `VITE_SUPABASE_ANON_KEY`
-  - `VITE_GOOGLE_CLIENT_ID` (optional)
-  - `VITE_GOOGLE_AUTH_PROXY` (optional; default used by app)
-  - `VITE_API_BASE_URL` (optional; default is `http://localhost:3001`)
-
-
-- **`server/.env`**
-  - `NEXT_PUBLIC_SUPABASE_URL`
-  - `SUPABASE_SERVICE_ROLE_KEY` (required for server-side analytics queries)
-  - `PORT` (optional; default `3001`)
-
-### 3) Run the API server
-
-Terminal 1:
-
+### Run Locally
 ```bash
-npm run dev:api
-```
-
-Health check:
-
-- `http://localhost:3001/health`
-
-### 4) Run the frontend
-
-Terminal 2:
-
-```bash
+# Terminal 1 — Frontend
 npm run dev
+
+# Terminal 2 — Backend API
+cd server && node index.js
 ```
+Visit `http://localhost:5173`
 
-Open:
+## 🌐 Live Demo
+[Live URL will go here once deployed]
 
-- `http://localhost:5173`
+## 👨‍💻 Author
+**Abdullah Hashmi**  
+AI Automation Engineer | Full-Stack Developer
+- GitHub: [@abdullahhashmidev](https://github.com/abdullahhashmidev)
+- LinkedIn: [Abdullah Hashmi](your-linkedin-url)
 
-
-## Verify dashboard analytics
-
-After Supabase credentials are set:
-
-- `http://localhost:3001/api/analytics` should return **200** JSON.
-
-
-## Lint / build
-
-```bash
-npm run lint
-npm run build
-```
-
-## Release/Packaging notes
-
-When creating a release zip, exclude:
-
-- `node_modules/`
-- real `.env` files (`.env`, `server/.env`)
-- `dist/` and `build/`
-- `.git/`
-- `check-env.mjs`
-
-
+## 📄 License
+This project is licensed under the MIT License.
