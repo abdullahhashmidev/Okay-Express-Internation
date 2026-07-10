@@ -1,0 +1,12 @@
+Zip packaging should exclude the following paths (used by packaging script):
+- node_modules
+- .env
+- .env.*
+- server/.env
+- server/.env.*
+- dist
+- build
+- .git
+- .gitignore
+- check-env.mjs
+
