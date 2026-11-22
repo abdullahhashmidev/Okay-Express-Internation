@@ -1,6 +1,6 @@
-# Okay Express International (OEI) 🚀
+# Okay Express International (OEI)
 
-### A modern, full-stack logistics & courier management platform
+A full-stack logistics and courier management platform with shipment tracking, an AI-powered support chat, an analytics dashboard and Google sign-in. Built to show production-style frontend and backend architecture.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -8,71 +8,79 @@
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-Backend-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
-## 📋 Overview
-OEI is a full-stack logistics and courier management web application featuring real-time shipment tracking, an AI-powered chat assistant, an analytics dashboard, and Google OAuth authentication — built to demonstrate production-grade frontend/backend architecture.
+## Features
 
-## ✨ Features
-- 🌍 Global shipment tracking with live status updates
+- 🌍 Shipment tracking with status updates
 - 🤖 AI-powered customer support chat widget
-- 📊 Analytics dashboard with real-time data visualization
-- 🔐 Secure authentication (Google OAuth + Supabase Auth)
-- 📱 Fully responsive, modern UI with Tailwind CSS v4
-- ⚡ Fast, type-safe frontend built with React + TypeScript + Vite
-- 🗄️ RESTful API backend with Express + Supabase (PostgreSQL)
+- 📊 Analytics dashboard
+- 🔐 Authentication with Google OAuth and Supabase Auth
+- 📱 Responsive UI built with Tailwind CSS v4
+- ⚡ Type-safe frontend with React, TypeScript and Vite
+- 🗄️ REST API with Express and Supabase (PostgreSQL)
 
-## 🛠️ Tech Stack
-**Frontend:** React, TypeScript, Vite, Tailwind CSS v4, Framer Motion  
-**Backend:** Node.js, Express  
-**Database/Auth:** Supabase (PostgreSQL, Auth)  
-**Deployment:** Vercel (frontend), Render (API)
+## Tech stack
 
-## 🚀 Getting Started
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React, TypeScript, Vite, Tailwind CSS v4, Framer Motion |
+| Backend | Node.js, Express |
+| Database and auth | Supabase (PostgreSQL, Auth) |
+| Deployment | Vercel (frontend), Render (API) |
 
-### Prerequisites
-- Node.js v18+
-- npm
+## Project structure
 
-### Installation
+```
+okay-express-international/
+├── src/          # React frontend
+├── public/       # Static assets
+├── server/       # Express API
+├── api/          # Serverless API routes
+├── index.html
+├── vercel.json
+└── vite.config.ts
+```
+
+## Getting started
+
+**Requirements:** Node.js 18+ and npm. You need a Supabase project and Google OAuth credentials.
+
 ```bash
-# Clone the repository
-git clone <repo-url>
-cd okay-express-internation
+# 1. Clone
+git clone https://github.com/abdullahhashmidev/oei-logistics-platform.git
+cd oei-logistics-platform
 
-# Install frontend dependencies
+# 2. Install frontend dependencies
 npm install
 
-# Install backend dependencies
+# 3. Install backend dependencies
 cd server && npm install && cd ..
-```
 
-### Environment Setup
-Copy the example env files and add your credentials:
-```bash
+# 4. Add environment variables
 cp .env.example .env
 cp server/.env.example server/.env
+# Fill in your Supabase URL, service role key and Google OAuth credentials
 ```
-Fill in your Supabase URL, Service Role Key, and Google OAuth credentials.
 
-### Run Locally
+**Security:** the service role key is server-only. Put it in `server/.env` and never in any `VITE_*` variable or frontend code.
+
+## Running locally
+
 ```bash
-# Terminal 1 — Frontend
+# Terminal 1: frontend (http://localhost:5173)
 npm run dev
 
-# Terminal 2 — Backend API
+# Terminal 2: API
 cd server && node index.js
 ```
-Visit `http://localhost:5173`
 
-## 🌐 Live Demo
-[Live URL will go here once deployed]
+## Live demo
 
-## 👨‍💻 Author
-**Abdullah Hashmi**  
-AI Automation Engineer | Full-Stack Developer
+Coming soon.
+
+## Author
+
+**Abdullah Hashmi**, AI Automation Engineer and Full-Stack Developer, Karachi, Pakistan
+
 - GitHub: [@abdullahhashmidev](https://github.com/abdullahhashmidev)
-- LinkedIn: [Abdullah Hashmi](your-linkedin-url)
-
-## 📄 License
-This project is licensed under the MIT License.
+- LinkedIn: [Abdullah Hashmi](https://www.linkedin.com/in/abdullah-hashmi-762290280/)
